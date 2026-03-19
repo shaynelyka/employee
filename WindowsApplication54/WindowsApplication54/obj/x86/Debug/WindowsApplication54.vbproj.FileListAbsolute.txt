@@ -1,0 +1,16 @@
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\bin\Debug\WindowsApplication54.exe
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\bin\Debug\WindowsApplication54.pdb
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\bin\Debug\WindowsApplication54.xml
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.Resources.resources
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\obj\x86\Debug\GenerateResource.write.1.tlog
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.exe
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.xml
+c:\users\statio135\documents\visual studio 2010\Projects\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.pdb
+C:\Users\statio135\Documents\Shayne,Jazelyn,Amber\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.exe
+C:\Users\statio135\Documents\Shayne,Jazelyn,Amber\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.xml
+C:\Users\statio135\Documents\Shayne,Jazelyn,Amber\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.pdb
+C:\Users\statio135\Documents\Visual Studio 2010\Projects\shayne,amber\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.exe
+C:\Users\statio135\Documents\Visual Studio 2010\Projects\shayne,amber\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.xml
+C:\Users\statio135\Documents\Visual Studio 2010\Projects\shayne,amber\WindowsApplication54\WindowsApplication54\obj\x86\Debug\WindowsApplication54.pdb
